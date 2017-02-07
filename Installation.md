@@ -5,13 +5,13 @@ Prerequisites:
 * JSVC (I used the simple `sudo apt-get install jsvc`, but it could be different for you, google it)
 
 ### Using provided jar files
-* Copy provided LogiGSK directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
+* Copy provided [LogiGSK](https://drive.google.com/open?id=0B9Jw3nU_1quKd2plRm5jUUo5bDQ) directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
 * Make sure that all files in /opt/LogiGSK have read permissions for current user.
 * Make sure that LogiGSK.jar is executable
 * Change all paths in /opt/LogiGSK/LogiGSK to the match the installation environment (`EXEC`, `JAVA_HOME`, `XDG_CURRENT_DESKTOP`, ... etc)
-* Copy LogiGSK.rules into /etc/udev/rules.d/
-* Copy 90_LogiGSK into /etc/pm/sleep.d/ (**this is required for the service to function correctly after resume from suspend or hibernate**)
-* Add LogiGSK.sh script to startup scripts (I added it to autostart, but it could be different for you, google it) and make sure script is run by current user and not `root`
+* Copy [LogiGSK.rules](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/LogiGSK.rules) into /etc/udev/rules.d/
+* Copy [90_LogiGSK](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/90_LogiGSK) into /etc/pm/sleep.d/ (**this is required for the service to function correctly after resume from suspend or hibernate**)
+* Add [LogiGSK.sh](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/LogiGSK.sh) script to startup scripts (I added it to autostart, but it could be different for you, google it) and make sure script is run by current user and not `root`
 * Open terminal and type `"/opt/LogiGSK/LogiGSK" start`
 * To open the LogiGSK configuration tool, either execute the LogiGSK.jar jar or click `open` in the system tray icon
 
