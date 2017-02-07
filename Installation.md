@@ -1,0 +1,21 @@
+## Linux
+This installation assumes LogiGSK is installed to /opt/LogiGSK. Make sure all paths in scripts are correct and accessible. A common mistake is that a user has no read and/or write permissions.
+Prerequisites:
+* Java
+* JSVC (I used the simple `sudo apt-get install jsvc`, but it could be different for you, google it)
+
+### Using provided jar files
+* Copy provided LogiGSK directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
+* Make sure that all files in /opt/LogiGSK have read permissions for current user.
+* Make sure that LogiGSK.jar is executable
+* Change all paths in /opt/LogiGSK/LogiGSK to the match the installation environment (`EXEC`, `JAVA_HOME`, `XDG_CURRENT_DESKTOP`, ... etc)
+* Copy LogiGSK.rules into /etc/udev/rules.d/
+* Copy 90_LogiGSK into /etc/pm/sleep.d/ (**this is required for the service to function correctly after resume from suspend or hibernate**)
+* Add LogiGSK.sh script to startup scripts (I added it to autostart, but it could be different for you, google it) and make sure script is run by current user and not `root`
+* Open terminal and type `"/opt/LogiGSK/LogiGSK" start`
+* To open the LogiGSK configuration tool, either execute the LogiGSK.jar jar or click `open` in the system tray icon
+
+### Compiling source code
+* Download the LogiGSK source directory
+* Open project in Netbeans (or import project to any other IDE)
+* Make desired modifications, then compile and use jars same as previous section
