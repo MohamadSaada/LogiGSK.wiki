@@ -5,7 +5,7 @@ Prerequisites:
 * JSVC (I used the simple `sudo apt-get install jsvc`, but it could be different for you, google it)
 
 ### Using provided jar files
-* Copy provided [LogiGSK](https://drive.google.com/open?id=0B9Jw3nU_1quKd2plRm5jUUo5bDQ) directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
+* Copy provided [LogiGSK](https://drive.google.com/open?id=0B9Jw3nU_1quKNFhjT004d2s1a3M) directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
 * Make sure that all files in /opt/LogiGSK have read permissions for current user.
 * Make sure that LogiGSK.jar is executable
 * Change all paths in /opt/LogiGSK/LogiGSK to the match the installation environment (`EXEC`, `JAVA_HOME`, `XDG_CURRENT_DESKTOP`, ... etc)
