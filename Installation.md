@@ -17,6 +17,26 @@ Prerequisites:
 
 [![LogiGSK installation guide on Linux Mint](https://img.youtube.com/vi/zjlgLxDDRxg/0.jpg)](https://www.youtube.com/watch?v=zjlgLxDDRxg)
 
+Steps taken on Linux Mint 17 KDE:
+
+* `sudo cp ~/Downloads/LogiGSK.rules /etc/udev/rules.d/`
+
+* `sudo chmod -R 755 /etc/udev/rules.d/LogiGSK.rules`
+
+* `sudo udevadm control --reload-rules`
+
+* `sudo tar -xf ~/Downloads/LogiGSK-V1.0.tar.gz -C /opt`
+
+* `sudo chown -R root:root /opt/LogiGSK/`
+
+* `sudo chmod -R 755 /opt/LogiGSK/`
+
+* `sudo cp /opt/LogiGSK/90_LogiGSK /etc/pm/sleep.d/`
+
+* `ln -sf /opt/LogiGSK/LogiGSK.sh ~/.config/autostart/LogiGSK.sh`
+
+* `"/opt/LogiGSK/LogiGSK" start`
+
 ### Compiling source code
 * Download the LogiGSK source directory
 * Open project in Netbeans (or import project to any other IDE)
