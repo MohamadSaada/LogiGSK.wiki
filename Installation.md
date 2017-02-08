@@ -9,7 +9,7 @@ Prerequisites:
 * Make sure that all files in /opt/LogiGSK have read permissions for current user.
 * Make sure that LogiGSK.jar is executable
 * Change all paths in /opt/LogiGSK/LogiGSK to the match the installation environment (`EXEC`, `JAVA_HOME`, `XDG_CURRENT_DESKTOP`, ... etc)
-* Copy [LogiGSK.rules](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/LogiGSK.rules) into /etc/udev/rules.d/
+* Copy [LogiGSK.rules](https://drive.google.com/open?id=0B9Jw3nU_1quKanhTQk9uU0RKMjQ) into /etc/udev/rules.d/
 * Copy [90_LogiGSK](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/90_LogiGSK) into /etc/pm/sleep.d/ (**this is required for the service to function correctly after resume from suspend or hibernate**)
 * Add [LogiGSK.sh](https://github.com/MohamadSaada/LogiGSK/blob/master/Scripts/LogiGSK.sh) script to startup scripts (I added it to autostart, but it could be different for you, google it) and make sure script is run by current user and not `root`
 * Open terminal and type `"/opt/LogiGSK/LogiGSK" start`
