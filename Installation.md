@@ -15,7 +15,7 @@ Prerequisites:
 * Open terminal and type `"/opt/LogiGSK/LogiGSK" start`
 * To open the LogiGSK configuration tool, either execute the LogiGSK.jar jar or click `open` in the system tray icon
 
-[![LogiGSK installation guide on Linux Mint](https://img.youtube.com/vi/zjlgLxDDRxg/0.jpg)](https://www.youtube.com/watch?v=zjlgLxDDRxg)
+[![LogiGSK installation guide on Linux Mint](https://img.youtube.com/vi/rrnsKWbfHGk/0.jpg)](https://www.youtube.com/watch?v=rrnsKWbfHGk)
 
 Steps taken on Linux Mint 17 KDE:
 
