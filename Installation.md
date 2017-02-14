@@ -4,6 +4,10 @@ Prerequisites:
 * Java
 * JSVC (I used the simple `sudo apt-get install jsvc`, but it could be different for you, google it)
 
+### Using provided package files (best way)
+* [.deb package](https://drive.google.com/open?id=0B9Jw3nU_1quKMzMyX2g3UGM3ZUk)
+* [.rpm package](https://drive.google.com/open?id=0B9Jw3nU_1quKcDFjRTZncEtjZm8)
+
 ### Using provided jar files
 * Copy provided [LogiGSK](https://drive.google.com/open?id=0B9Jw3nU_1quKNFhjT004d2s1a3M) directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
 * Make sure that all files in /opt/LogiGSK have read permissions for current user.
