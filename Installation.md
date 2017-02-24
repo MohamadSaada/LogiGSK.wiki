@@ -26,7 +26,7 @@ Please note that the package creator script `logigsk-buildpackage` uses Apache A
 
 Please note that this script is very similar to the package creating script but it doesn't create a package, but rather installs the files directly to the directories bypassing the package installation through package manager step. it also differs from the package installation step in that it has an UNINSTALL script which can be executed by running `sudo logigsk UNINSATLL`.
 
-### Using provided jar files(Old and not recommended)
+### Using provided jar files(old and not recommended)
 * Copy provided [LogiGSK](https://drive.google.com/open?id=0B9Jw3nU_1quKNFhjT004d2s1a3M) directory into /opt or any other preferred directory (**please note that if a directory other than /opt is used all paths in scripts must be corrected and accessible**)
 * Make sure that all files in /opt/LogiGSK have read permissions for current user.
 * Make sure that LogiGSK.jar is executable
